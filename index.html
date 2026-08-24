@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raya Store | Elegant Women's Fashion | Indiranagar, Bengaluru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: { 50: '#fdf2f8', 500: '#db2777', 600: '#be185d' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-bg { background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%); }
+    </style>
+</head>
+<body class="text-gray-900 bg-white antialiased">
+
+    <!-- Announcement Bar -->
+    <div class="bg-brand-600 text-white py-2 text-center text-sm font-medium">
+        <span class="flex items-center justify-center gap-2">
+            ⭐ 4.9★ Rated on Google (120+ Reviews) | Visit us in Indiranagar, Bengaluru
+        </span>
+    </div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100">
+        <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="text-2xl font-display font-bold text-brand-600">RAYA<span class="text-gray-900">STORE</span></div>
+            <div class="hidden md:flex items-center gap-8 font-medium">
+                <a href="#services" class="hover:text-brand-600 transition">Services</a>
+                <a href="#about" class="hover:text-brand-600 transition">Our Story</a>
+                <a href="#contact" class="hover:text-brand-600 transition">Contact</a>
+            </div>
+            <a href="#booking" class="bg-gray-900 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-brand-600 transition text-sm">Book Consultation</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="gradient-bg py-20 px-6">
+        <div class="container mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-brand-600 font-bold tracking-wider uppercase text-sm">Boutique Excellence</span>
+                <h1 class="text-5xl md:text-6xl font-display font-bold leading-tight mt-4 mb-6">Elevate Your Style with Raya Store</h1>
+                <p class="text-lg text-gray-600 mb-8 max-w-lg">From hand-picked couture to signature styling, experience fashion that speaks to you. Now offering streamlined digital experiences for our Bangalore community.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="https://wa.me/919901567576?text=Hello%20Raya%20Store,%20I%20want%20to%20inquire%20about%20your%20services." class="bg-brand-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-pink-700 transition">WhatsApp Inquiry</a>
+                    <a href="#services" class="border border-gray-300 px-8 py-4 rounded-xl font-bold hover:bg-gray-50 transition">View Services</a>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-xl shadow-pink-100 border border-pink-50">
+                <div class="space-y-6">
+                    <div class="flex items-center gap-4 border-b pb-6">
+                        <div class="bg-green-100 p-3 rounded-full text-green-700">✓</div>
+                        <div><p class="font-bold">Verified 4.9★ Rating</p><p class="text-sm text-gray-500">120+ Happy Clients</p></div>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="bg-blue-100 p-3 rounded-full text-blue-700">📍</div>
+                        <div><p class="font-bold">Indiranagar Location</p><p class="text-sm text-gray-500">Open Daily 11AM - 8PM</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="py-20 container mx-auto px-6">
+        <h2 class="text-4xl font-display font-bold text-center mb-16">Our Core Offerings</h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {[ {t:"Signature Consultation", d:"Personalized fashion audit."}, {t:"Turnaround Package", d:"Complete wardrobe styling."}, {t:"Enterprise Care", d:"Bulk/Boutique solutions."}, {t:"VIP Support", d:"24/7 dedicated assistance."} ].map(s => (
+                <div class="p-8 rounded-2xl border border-gray-100 hover:border-brand-500 transition hover:shadow-lg">
+                    <div class="w-12 h-12 bg-pink-50 rounded-lg mb-4"></div>
+                    <h3 class="font-bold text-xl mb-2">{s.t}</h3>
+                    <p class="text-gray-500 text-sm">{s.d}</p>
+                </div>
+            ))}
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="booking" class="py-20 bg-gray-50">
+        <div class="max-w-xl mx-auto px-6">
+            <h2 class="text-3xl font-display font-bold mb-8 text-center">Book Your Session</h2>
+            <form id="contactForm" class="bg-white p-8 rounded-2xl shadow-sm space-y-4">
+                <div id="formFeedback" class="hidden p-4 rounded-lg bg-green-50 text-green-700 font-medium mb-4">Request received! We'll reach out shortly.</div>
+                <input type="text" placeholder="Your Name" required class="w-full p-4 border rounded-xl">
+                <input type="email" placeholder="Email Address" required class="w-full p-4 border rounded-xl">
+                <textarea placeholder="Tell us about your style goals..." required class="w-full p-4 border rounded-xl h-32"></textarea>
+                <button type="submit" class="w-full bg-brand-600 text-white py-4 rounded-xl font-bold hover:bg-brand-700 transition">Submit Inquiry</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-20 container mx-auto px-6">
+        <h2 class="text-3xl font-display font-bold mb-12 text-center">Frequently Asked Questions</h2>
+        <div class="max-w-2xl mx-auto space-y-4">
+            <div class="border-b border-gray-200 pb-4">
+                <button onclick="this.nextElementSibling.classList.toggle('hidden')" class="w-full text-left font-bold py-2 flex justify-between">How do I order? <span>+</span></button>
+                <div class="hidden pt-2 text-gray-600">Message us on WhatsApp to check stock and finalize your order directly.</div>
+            </div>
+            <div class="border-b border-gray-200 pb-4">
+                <button onclick="this.nextElementSibling.classList.toggle('hidden')" class="w-full text-left font-bold py-2 flex justify-between">Where is the store located? <span>+</span></button>
+                <div class="hidden pt-2 text-gray-600">We are located in the heart of Indiranagar, Bengaluru. Visit us for an in-store experience!</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 text-center">
+        <p class="font-bold text-white mb-2">RAYA STORE</p>
+        <p class="text-sm">Indiranagar, Bengaluru, KA | +91 99015 67576</p>
+        <p class="text-xs mt-8">&copy; 2024 Raya Store. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').onsubmit = function(e) {
+            e.preventDefault();
+            const feedback = document.getElementById('formFeedback');
+            feedback.classList.remove('hidden');
+            this.reset();
+        };
+    </script>
+</body>
+</html>
